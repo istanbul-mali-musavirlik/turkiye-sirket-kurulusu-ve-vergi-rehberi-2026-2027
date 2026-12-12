@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "2026.12",
+  "jurisdiction": "TR",
+  "cityChamberScenario": "İstanbul Ticaret Odası (İTO) - Tek Ortaklı Kuruluş Senaryosu",
+  "canonicalSourceUrl": "https://www.istanbulmalimusavirlik.net/sirket-kurulusu-rehberi-sartlari-ve-maliyetleri/",
+  "revaluationRate2027ProjectionPercent": 27.83,
+  "lastStatutoryCheck": "2026-12-05",
+  "maintainer": {
+    "name": "İstanbul Mali Müşavirlik – SMMM Ayşe Nil Boyacıoğlu",
+    "author": "SMMM Ayşe Nil Boyacıoğlu",
+    "chamber": "İSMMMO",
+    "registryNumber": "49830",
+    "website": "https://www.istanbulmalimusavirlik.net/",
+    "digitalPortalUrl": "https://www.istanbulmalimusavirlik.net/dijital-mali-musavirlik/",
+    "cpaFeeTariffGuideUrl": "https://www.istanbulmalimusavirlik.net/2026-mali-musavirlik-ucret-tarifesi-ve-defter-tutma-bedelleri/"
+  },
+  "entityTypes": {
+    "soleProprietorship": {
+      "trName": "Şahıs İşletmesi (Gerçek Kişi)",
+      "statutoryBasis": "193 s. GVK m. 37 / m. 65",
+      "setupTimeBusinessDays": "1",
+      "minimumCapitalTRY": 0,
+      "preRegistrationBankBlockageTRY": 0,
+      "taxRegime": "15% - 40% artan oranlı Gelir Vergisi (GVK m. 103)",
+      "officialSetupCostsTRY": {
+        "tradeRegistryFee": 0,
+        "itoAndTtsg": 0,
+        "competitionAuthorityFee": 0,
+        "notaryRange": [2500, 3200],
+        "eSignature3YearRange": [1500, 1800],
+        "totalOfficialSetupCostRange": [4000, 5000]
+      },
+      "eDocumentMandate2027": "GİB Defter-Beyan; 01.01.2027 itibarıyla 0 TL sınırlı Tam e-Arşiv Fatura (598 s. VUK GT)"
+    },
+    "limitedLiabilityCompany": {
+      "trName": "Limited Şirket (LTD. ŞTİ.)",
+      "statutoryBasis": "6102 s. TTK m. 573-644",
+      "setupTimeBusinessDays": "2-4",
+      "minimumCapitalTRY": 50000,
+      "preRegistrationBankBlockageTRY": 0,
+      "capitalPaymentDeadlineMonths": 24,
+      "taxRegime": "25% Sabit Kurumlar Vergisi (KVK m. 32); mal ihracatında 20%; üretimde 2027'de 12.5% (7582 s.K.); ilk 3 yıl yurt içi asgari kurumlar vergisi muafiyeti (KVK m. 32/C-5)",
+      "officialSetupCostsTRY": {
+        "tradeRegistryFee": 0,
+        "itoRegistrationBooksAndTtsgRange": [9961, 10211],
+        "competitionAuthorityFee": 20,
+        "notaryRange": [2500, 4000],
+        "maliMuhurAndESignatureRange": [3240, 3540],
+        "totalOfficialSetupCostRange": [15721, 17771]
+      },
+      "eDocumentMandate2027": "İlk günden e-Defter + Pay/GK ETDS + 0 TL Tam e-Arşiv / e-Fatura"
+    },
+    "jointStockCompany": {
+      "trName": "Anonim Şirket (A.Ş.)",
+      "statutoryBasis": "6102 s. TTK m. 329-563",
+      "setupTimeBusinessDays": "2-4",
+      "minimumCapitalTRY": 250000,
+      "preRegistrationBankBlockageTRY": 62500,
+      "mandatoryLawyerCapitalThresholdTRY": 1250000,
+      "shareSaleTaxExemption": "Pay senedi / geçici ilmühaber ile 2 yıl elde tutma sonrası %0 Gelir Vergisi (GVK Mük. m. 80)",
+      "officialSetupCostsTRY": {
+        "tradeRegistryFee": 0,
+        "itoRegistrationBooksAndTtsgRange": [10200, 11500],
+        "competitionAuthorityFee": 100,
+        "notaryRange": [3000, 4500],
+        "maliMuhurAndESignatureRange": [3240, 3540],
+        "totalOfficialSetupCostRange": [16540, 19640]
+      },
+      "eDocumentMandate2027": "İlk günden e-Defter + Pay/GK ETDS + 0 TL Tam e-Arşiv / e-Fatura"
+    }
+  },
+  "monthlyFixedStatutoryObligationsZeroInvoiceTRY": {
+    "monthlyVatAndQuarterlyWithholdingStampTaxAvg": 1104.23,
+    "founder4bBagkurDiscounted": 10156.73,
+    "founder4bBagkurUndiscounted": 11808.23,
+    "totalMonthlyFixedPublicObligation": 11260.96,
+    "statutoryNotes": "Kira stopajı ve 3568 s. Kanun m. 46 kapsamındaki aylık SMMM defter tutma bedeli hariçtir."
+  }
+}
